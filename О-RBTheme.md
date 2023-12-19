@@ -97,7 +97,7 @@ Example of theme.xaml file layout:
 ```
 
 **Note: value**
-````xaml
+```xaml
 <FontFamily x:Key="MainFont">
         "pack://application:,,,/Resources/Fonts/Inter/#Inter"
 </FontFamily>
