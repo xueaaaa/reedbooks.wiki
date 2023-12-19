@@ -1,5 +1,5 @@
 # Русский
-_Функция доступна на версии: 1.1.2.0+_
+_Функция доступна на версии: 0.1.2.0+_
 
 RBTheme (.rbtheme) - файл темы для ReedBooks, представленный zip-архивом с расширением .rbtheme. Состоит из двух файлов:
 1. info.json;
@@ -54,7 +54,7 @@ RBTheme (.rbtheme) - файл темы для ReedBooks, представлен�
 ***
 
 # English
-_The function is available on version: 1.1.2.0+_
+_The function is available on version: 0.1.2.0+_
 
 RBTheme (.rbtheme) is a theme file for ReedBooks, represented by a zip archive with the extension .rbtheme. It consists of two files:
 1. info.json;
