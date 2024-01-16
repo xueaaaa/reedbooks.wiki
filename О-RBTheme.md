@@ -118,8 +118,6 @@ Example of theme.xaml file layout:
 </ResourceDictionary>
 ```
 
-Translated with DeepL.com (free version)
-
 Example of theme.xaml file layout:
 ```xaml
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
