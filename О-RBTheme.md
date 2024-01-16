@@ -118,20 +118,4 @@ Example of theme.xaml file layout:
 </ResourceDictionary>
 ```
 
-Example of theme.xaml file layout:
-```xaml
-<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <FontFamily x:Key="MainFont">
-        "pack://application:,,,/Resources/Fonts/Inter/#Inter"
-    </FontFamily>
-    <SolidColorBrush x:Key="window_background_color">##661e1e</SolidColorBrush>
-    <SolidColorBrush x:Key="container_background_color">##8f3737</SolidColorBrush>
-    <SolidColorBrush x:Key="book_background_color">##ec1414</SolidColorBrush>
-    <SolidColorBrush x:Key="accent_color">##bf3131</SolidColorBrush>
-    <SolidColorBrush x:Key="text_color">#ffffff</SolidColorBrush>
-    <SolidColorBrush x:Key="hint_color">##d9d9d9</SolidColorBrush>
-</ResourceDictionary>
-```
-
 Color data is specified in SolidColorBrush **only** attributes with names from the example in HEX format.
